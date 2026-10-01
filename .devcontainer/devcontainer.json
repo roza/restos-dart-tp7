@@ -1,0 +1,20 @@
+{
+  "name": "Restos de Marseille (TP7)",
+  "image": "dart:stable",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "Dart-Code.dart-code"
+      ],
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash"
+      }
+    },
+    "codespaces": {
+      "openFiles": [
+        "LISEZMOI.md"
+      ]
+    }
+  },
+  "postCreateCommand": "dart pub get"
+}
