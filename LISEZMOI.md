@@ -11,6 +11,8 @@ dart test
 - `bin/decouverte.dart` : premier contact avec `async` / `await`
 - `test/data/page_13207.json` : une **vraie réponse** de l'API (5 restaurants
   du 7e arrondissement), enregistrée pour tester sans réseau
+- `lib/restaurant_query.dart` et `test/restaurant_query_test.dart` : la
+  classe qui construit les requêtes, **fournie** (partie 4 de l'énoncé)
 
 ## Travailler dans le navigateur (GitHub Codespaces)
 
